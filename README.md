@@ -206,30 +206,30 @@ Screenshot program disimpan di dalam folder `dokumentasi/` pada root project. Gu
 
 ![Form ubah Kandidat](dokumentasi/kandidat-edit.png)
 
-**4. Hasil pengelolaan data Kandidat**
-
-![Hasil pengelolaan data Kandidat](dokumentasi/kandidat-result.png)
-
-**5. Tampilan utama halaman Lowongan**
-
-![Tampilan utama halaman Lowongan](dokumentasi/lowongan-interface.png)
-
-**6. Form tambah Lowongan**
-
-![Form tambah Lowongan](dokumentasi/lowongan-create.png)
-
-**7. Form ubah Lowongan**
-
-![Form ubah Lowongan](dokumentasi/lowongan-edit.png)
-
-**8. Hasil pengelolaan data Lowongan**
-
-![Hasil pengelolaan data Lowongan](dokumentasi/lowongan-result.png)
-
-**9. Contoh penerapan Delete pada Kandidat**
+**4. Contoh penerapan Delete pada Kandidat**
 
 ![Delete Kandidat](dokumentasi/kandidat-delete.png)
 
-**10. Contoh penerapan Delete pada Lowongan**
+**5. Hasil pengelolaan data Kandidat**
+
+![Hasil pengelolaan data Kandidat](dokumentasi/kandidat-result.png)
+
+**6. Tampilan utama halaman Lowongan**
+
+![Tampilan utama halaman Lowongan](dokumentasi/lowongan-interface.png)
+
+**7. Form tambah Lowongan**
+
+![Form tambah Lowongan](dokumentasi/lowongan-create.png)
+
+**8. Form ubah Lowongan**
+
+![Form ubah Lowongan](dokumentasi/lowongan-edit.png)
+
+**9. Contoh penerapan Delete pada Lowongan**
 
 ![Delete Lowongan](dokumentasi/lowongan-delete.png)
+
+**10. Hasil pengelolaan data Lowongan**
+
+![Hasil pengelolaan data Lowongan](dokumentasi/lowongan-result.png)
